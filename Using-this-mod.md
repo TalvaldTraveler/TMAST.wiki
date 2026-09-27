@@ -24,8 +24,8 @@ Since the script controlling the different screens are local scripts, you need t
 
 Represents signal shadow and structural impact on the signal from satellites, when landscape or structures may block, degrade and reflect the signal sent from the satellite. This variable supports these two values, beside false or nil. `"Multipathing"` and `"Multipathing"`. This variable with the blocked value is the third highest priority variable, meanwhile this variable with the multipathing value is the sixth highest priority variable.
 
-`target setVariable ["TMAST_GPSjammed", "Blocked", true];`<br/>
-`target setVariable ["TMAST_GPSjammed", "Multipathing", true];`
+`target setVariable ["TMAST_GPSshadow", "Blocked", true];`<br/>
+`target setVariable ["TMAST_GPSshadow", "Multipathing", true];`
 
 Connected to `"TMAST_GPSshadow"` when using the value "Multipathing", you have a connected variable `"TMAST_GPSShadowData"`, this variable controls the shift in position during multipathing.<br/> You don't need to define this variable, since it will default to the array [1337,69] if its not defined, but if you want to have some control, then you should also define this variable to the player character.<br/>
 The value of this variable is an array, where the first argument is meter from the original position the shifted position should be, and the second argument are the direction from the original position.
