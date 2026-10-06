@@ -17,8 +17,8 @@ These function need to be run on the machine to the player or players who should
 
 TMAST_fnc_signalPathingTimerEH, has three optional arguments one can add when calling it. These do not need to be defined, and has default values defined in the function, but if you want to change how long the base countdown should be or how the two different choices should be weighted, then you can do it by adding your values to the argument in front of the function.
 
-timeEffect: Is the value the counter need to reach before it select one of the two options, a higher number means longer time between the changes.
-pathErrorWeight: This is the weight of the value of Multipathing, a higher number means more likely that Multipathing is selected.
+timeEffect: Is the value the counter need to reach before it select one of the two options, a higher number means longer time between the changes.<br/>
+pathErrorWeight: This is the weight of the value of Multipathing, a higher number means more likely that Multipathing is selected.<br/>
 pathNormWeigth: This is the weight of the value of false, a higher number means more likely that false is selected.
 
 ### TMAST_fnc_signalShadowTimerEH
@@ -27,8 +27,8 @@ pathNormWeigth: This is the weight of the value of false, a higher number means 
 
 TMAST_fnc_signalShadowTimerEH, has like the previous function three optional arguments one can add when calling it. These do not need to be defined, and has default values defined in the function, but if you want to change how long the base countdown should be or how the two different choices should be weighted, then you can do it by adding your values to the argument in front of the function.
 
-timeEffect: Is the value the counter need to reach before it select one of the two options, a higher number means longer time between the changes.
-blockWeigth: This is the weight of the value of blocked, a higher number means more likely that blocked is selected.
+timeEffect: Is the value the counter need to reach before it select one of the two options, a higher number means longer time between the changes.<br/>
+blockWeigth: This is the weight of the value of blocked, a higher number means more likely that blocked is selected.<br/>
 normWeigth: This is the weight of the value of false, a higher number means more likely that false is selected.
 
 
@@ -38,9 +38,9 @@ normWeigth: This is the weight of the value of false, a higher number means more
 
 TMAST_fnc_signalScintillationTimerEH, instead of three optional arguments, it has four optional arguments one can add when calling it. These do not need to be defined, and has default values defined in the function, but if you want to change how long the base countdown should be or how the two different choices should be weighted, then you can do it by adding your values to the argument in front of the function.
 
-timeEffect: Is the value the counter need to reach before it select one of the two options, a higher number means longer time between the changes.
-lagWeigth: This is the weight of the value of Multipathing, a higher number means more likely that blocked is selected.
-blockWeigth: This is the weight of the value of blocked, a higher number means more likely that false is selected.
+timeEffect: Is the value the counter need to reach before it select one of the two options, a higher number means longer time between the changes.<br/>
+lagWeigth: This is the weight of the value of Multipathing, a higher number means more likely that blocked is selected.<br/>
+blockWeigth: This is the weight of the value of blocked, a higher number means more likely that false is selected.<br/>
 normWeigth: This is the weight of the value of false, a higher number means more likely that false is selected.
 
 
