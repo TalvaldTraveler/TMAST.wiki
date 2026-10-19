@@ -109,3 +109,28 @@ pathingWeight - This should be a number. Default value is 30. This argument defi
 signalWeight - This should be a number. Default value is 20. This argument defines the selection weight to normal signals in a shifting cycle, a higher number increases the chances for normal signal to be selected. Setting it to 0 will be disable it from being selected. 
 
 altitude - This should be a number. Default value is 750. This argument defines the the height over sea level one need to be to be defined outside the interference area, if they are inside the marker area. Letting for example planes fly over valleys without getting interference, meanwhile infantry inside the valley will get interference. 
+
+
+### TMAST_fnc_setUpScintillation
+
+This function lets you set up a script that will run on the server and set the scintillation for a an array of selected players. The signal states can be blocked signals, lagging/shifted signals or normal signals. You can decide to have only blocked or and shifted signals. 
+
+This function should be called on the server, and only on the server, since it has global effects.
+
+When calling this function, you can provide up to six arguments, where all six arguments are optional.
+
+`[timeEffect, lagWeight, blockWeigth, normWeigth, laggingInformation, target] call TMAST_fnc_setUpScintillation;`
+
+timeEffect - This should be a number. Default value is 120. This argument represent how long a shifting cycle should be.
+
+lagWeight - This should be a number. Default value is 50. This argument defines the selection weight to lagging/shifting signals in a shifting cycle, a higher number increases the chances for this to be selected. Setting it to 0 will be disable it from being selected. 
+
+blockWeigth - This should be a number. Default value is 25. This argument defines the selection weight to blocked signals in a shifting cycle, a higher number increases the chances for this to be selected. Setting it to 0 will be disable it from being selected. 
+
+normWeigth - This should be a number. Default value is 25. This argument defines the selection weight to normal signals in a shifting cycle, a higher number increases the chances for this to be selected. Setting it to 0 will be disable it from being selected. 
+
+laggingInformation - This should be an array of two numbers. Default value is [670,67]. The first number is the distance from the real position the shifted position should be, the second number is the direction from the real position.
+
+target - This should be an array of players. Default value is allPlayers. The argument defines who should be targeted by the scintillation.
+
+To disable the scintillation, you can set the missionNamespace variable "TMAST_ScintillationEnabled" to false or nil. This will stop this script and set all targeted players to have normal signals. 
