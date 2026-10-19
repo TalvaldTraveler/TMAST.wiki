@@ -18,9 +18,9 @@ But, it's not only players who can have their signals blocked, UAVs can also hav
 In this add-on there is 3 to 4 possible cases of blockers.
 The first one is the added script from the mod [No GPS Under Water](https://steamcommunity.com/sharedfiles/filedetails/?id=3375802353), this script if called, will let you block the gps signal for players who are under water. Beside this script, the 3 cases for blocked signals are:
 
-[Jamming](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mod#tmast_gpsjammed)<br/>
-[Signal Shadow](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mod#tmast_gpsshadow)<br/>
-[Scintillation](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mod#tmast_gpsscintillation)<br/>
+[Jamming](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mods-variables#tmast_gpsjammed)<br/>
+[Signal Shadow](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mods-variables#tmast_gpsshadow)<br/>
+[Scintillation](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mods-variables#tmast_gpsscintillation)<br/>
 
 _Jamming_, signals are drowned out by someone overwhelming it with other signals, often from a conscious action, but sometime an unconscious action can also be a source.  
 
@@ -46,9 +46,9 @@ UAVs can also have their signals shifted, here the information they send to the 
 
 There is 3 to 4 types of shifted signals in this mod, they are as follows:
 
-[Signal Shadow](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mod-variables#tmast_gpsshadow)<br/>
-[Scintillation](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mod-variables#tmast_gpsscintillation)<br/>
-[Spoofing](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mod-variables#tmast_gpshacked)<br/>
+[Signal Shadow](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mods-variables#tmast_gpsshadow)<br/>
+[Scintillation](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mods-variables#tmast_gpsscintillation)<br/>
+[Spoofing](https://github.com/TalvaldTraveler/TMAST/wiki/Using-this-mods-variables#tmast_gpshacked)<br/>
 
 _Multipathing_, signals are shifted because signals sent out from the satellite may be reflected in the landscape or in objects so it ends up being picked up by the GPS. These signals may have changed a little bit by its traveler, but one of the problem is that this signals are often a little bit later than the signals sent with the main path. 
 
